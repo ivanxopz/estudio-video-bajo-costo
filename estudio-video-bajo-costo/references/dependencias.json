@@ -1,0 +1,117 @@
+{
+  "version": "0.1.0",
+  "fecha_referencia": "2026-12-23",
+  "advertencia": "Versiones históricas observadas, no promesas de compatibilidad ni requisitos universales. No instalar automáticamente.",
+  "base": [
+    {
+      "nombre": "Python",
+      "version_referencia": "3.12.10",
+      "fuente": "https://www.python.org/downloads/",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "Node/npm",
+      "version_referencia": "22.22.0 (aislado)",
+      "fuente": "https://nodejs.org/en/download",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "FFmpeg/FFprobe",
+      "version_referencia": "9.1",
+      "fuente": "https://ffmpeg.org/download.html",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "HyperFrames",
+      "version_referencia": "0.10.58",
+      "fuente": "https://github.com/heygen-com/hyperframes",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "GSAP",
+      "version_referencia": "3.13.0",
+      "fuente": "https://github.com/greensock/GSAP",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "Chromium compatible",
+      "version_referencia": "según doctor",
+      "fuente": "https://github.com/heygen-com/hyperframes",
+      "estado": "probado históricamente"
+    }
+  ],
+  "opcionales": [
+    {
+      "nombre": "edge-tts",
+      "version_referencia": "7.4.2",
+      "fuente": "https://github.com/rany2/edge-tts",
+      "estado": "probado, online"
+    },
+    {
+      "nombre": "faster-whisper",
+      "version_referencia": "1.2.1",
+      "fuente": "https://github.com/SYSTRAN/faster-whisper",
+      "estado": "tiny CPU/int8 probado, modelo separado"
+    },
+    {
+      "nombre": "Blender",
+      "version_referencia": "5.2.5 portable",
+      "fuente": "https://www.blender.org/download/",
+      "estado": "probado históricamente"
+    },
+    {
+      "nombre": "ComfyUI Portable",
+      "version_referencia": "0.49.0 cu126",
+      "fuente": "https://github.com/Comfy-Org/ComfyUI",
+      "estado": "probado GTX 1650; opcional"
+    },
+    {
+      "nombre": "LTX-Video 2B Distilled FP8/T5",
+      "version_referencia": "0.9.8",
+      "fuente": "https://huggingface.co/Lightricks/LTX-Video",
+      "estado": "probado local en baja resolución; 9.62 GB pesos totales con encoder"
+    },
+    {
+      "nombre": "Real-ESRGAN ncnn-vulkan",
+      "version_referencia": "20220424",
+      "fuente": "https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan",
+      "estado": "referencia local"
+    },
+    {
+      "nombre": "Remotion",
+      "version_referencia": null,
+      "fuente": "https://www.remotion.dev/",
+      "estado": "alternativa; revisar licencia"
+    },
+    {
+      "nombre": "Earshot",
+      "version_referencia": "1.0.0 commit 613c86743cc912c1dbbbf7a8c54ac472184b5b05",
+      "fuente": "https://github.com/Leonxlnx/earshot",
+      "estado": "WAV y medición CPU verificados; pip check OK, handshake/listado MCP (20), modelos CLAP/AST safetensors cacheados, describe offline OK en una muestra; etiquetas AST incongruentes; venv distinto de Blender MCP"
+    },
+    {
+      "nombre": "yt-dlp",
+      "version_referencia": "2026.12.12",
+      "fuente": "https://github.com/yt-dlp/yt-dlp",
+      "estado": "ejecutable y extractores confirmados; descarga con login no probada"
+    },
+    {
+      "nombre": "Blender MCP",
+      "version_referencia": "2.7.0 commit ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+      "fuente": "https://github.com/ahujasid/mcp-for-blender",
+      "estado": "socket localhost y consulta de escena de prueba verificados; venv aislado"
+    },
+    {
+      "nombre": "Google Flow / Nano Banana / Gemini Omni / Veo",
+      "version_referencia": null,
+      "fuente": "https://support.google.com/flow/",
+      "estado": "servicio opcional; comprobar condiciones, coste y autorización en vivo"
+    },
+    {
+      "nombre": "Git",
+      "version_referencia": null,
+      "fuente": "https://git-scm.com/downloads",
+      "estado": "opcional para versionar"
+    }
+  ]
+}
