@@ -10,7 +10,7 @@ Una metodología para producir contenido audiovisual original en equipos modesto
 - Herramientas originales para crear una estructura de proyecto sin sobrescribir y verificar FFmpeg. Un entorno Node bloqueado a la configuración histórica del piloto, separado del agente.
 
 ## Inicio rápido
-1. Descarga o clona este repositorio una vez publicado; de momento esta edición es una carpeta de revisión local. No requiere crear una cuenta nueva para renderizar localmente.
+1. Descarga o clona este repositorio si tienes acceso; la edición inicial está en revisión privada. No requiere crear una cuenta nueva para renderizar localmente.
 2. Lee el manual. Instala Python, Node.js y FFmpeg desde sus fuentes oficiales. Instala el motor local indicado, no todos los módulos opcionales.
 3. En un agente compatible con Agent Skills, copia la carpeta completa `estudio-video-bajo-costo` a la ubicación de skills de tu proyecto o agente. Para Codex, una ruta local de proyecto habitual es `.agents/skills/estudio-video-bajo-costo/`; verifica la documentación de tu versión. No confundas la raíz del repositorio con el directorio de skill.
 4. Desde la raíz del repositorio, ejecuta `python estudio-video-bajo-costo/scripts/crear_estudio.py --destino "C:\Videos\MiEstudio"`. El script imprime el plan y solo lo aplica con `--crear`. Elige tu propia carpeta vacía.
@@ -28,7 +28,7 @@ La rama híbrida es optativa: primero storyboard, identidad y animatic; solo si 
 ## Estado para GitHub
 Edición inicial v0.1.0: documentación original, dependencias y utilidades de diagnóstico listas para revisar. La prueba de humo no valida todos los escenarios ni constituye certificación de todos los módulos. Las dependencias se descargan desde sus fuentes: no se redistribuyen otras skills, modelos, assets privados, cuentas, historiales ni credenciales.
  
-**Licencia propuesta**: MIT únicamente para la documentación/código original de este repositorio, pendiente de aprobación del titular antes de publicar. Lee [LICENCIA-PROPUESTA.md](LICENCIA-PROPUESTA.md) y [referencias de terceros](estudio-video-bajo-costo/references/catalogo.md). Los programas y recursos externos conservan sus propios términos. No se ha publicado ni inicializado un remoto.
+**Licencia propuesta**: MIT únicamente para la documentación/código original de este repositorio, pendiente de aprobación del titular antes de publicar. Lee [LICENCIA-PROPUESTA.md](LICENCIA-PROPUESTA.md) y [referencias de terceros](estudio-video-bajo-costo/references/catalogo.md). Los programas y recursos externos conservan sus propios términos. Esta edición se encuentra en un repositorio privado de revisión; aún no se ha publicado ni licenciado para distribución pública.
 
 Resultados reproducibles: [VALIDACION.md](VALIDACION.md).
 
