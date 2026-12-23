@@ -3,6 +3,10 @@
 ## Alcance
 Este manual usa Windows 11 x64 como entorno de referencia. El enfoque es portable; Linux/macOS necesitan adaptar rutas, ejecutables y dependencias. Una instalación nueva no está certificada en todas las máquinas. La ruta 2D es el punto de partida, no el modelo generativo.
 
+## Equipo de referencia verificado
+
+El procedimiento probado corresponde a un Intel i5-10300H (4 núcleos, 8 hilos), 32 GB RAM (31,8 GiB utilizables), GTX 1650 con 4 GB VRAM, dos SSD de 512 y 500 GB nominales, Windows 11 Home x64. Para iniciar con 2D y audio básico recomendamos 16 GB RAM, CPU de 4 núcleos y SSD con 30 GB libres; una GPU dedicada no es imprescindible. Para 3D moderado y módulos opcionales, apuntar a 32 GB RAM y 60–100 GB libres. Los equipos de menor capacidad requieren una prueba de humo; no se han certificado. Consulta [perfiles y pruebas](decisiones.md).
+
 ### Etapa A · revisar antes de instalar
 Desde PowerShell, en una carpeta elegida:
 

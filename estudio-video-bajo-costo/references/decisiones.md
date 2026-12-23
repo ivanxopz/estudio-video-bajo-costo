@@ -12,6 +12,27 @@ Estas categorías son **orientativas**, no mínimos oficiales. Comprueba el hard
 
 Recomendación de espacio orientativa: 15–25 GB libres para dependencias 2D, caché y exportaciones pequeñas; 20–30 GB adicionales para exploración generativa pequeña, según modelo. Si no caben, optar por la ruta 2D. Mantener registro de modelo, semilla, resolución nativa, upscale, GPU, picos medidos, tiempo y número de intentos.
 
+## Equipo de referencia verificado
+
+Inventario comprobado el 23 de diciembre de 2026 mediante consulta del sistema y NVIDIA-SMI:
+
+- Intel Core i5-10300H (2,50 GHz base; 4 núcleos físicos y 8 hilos).
+- 32 GB RAM instalada; 31,8 GiB disponibles para el sistema.
+- NVIDIA GeForce GTX 1650; 4096 MiB VRAM dedicada; driver 621.01.
+- SSD físico de 512 GB y SSD físico de 500 GB nominales. Unidad de trabajo C: con 130,7 GiB libres en la revisión (valor variable, no mínimo).
+- Windows 11 Home Single Language de 64 bits, versión de sistema 10.0.26300.
+
+### Configuraciones de entrada que recomendamos
+
+| Ruta | CPU / RAM sugerida | GPU | Disco libre sugerido | Alcance |
+|---|---|---|---|---|
+| Prototipo económico | 4 núcleos / 8–12 GB | Integrada o ninguna dedicada | 20–30 GB | Probar HTML/SVG y montaje básico 540–720p, un trabajo cada vez. No validado con 8 GB. |
+| Estudio local recomendado | 4 núcleos o más / 16 GB | No imprescindible para 2D | 30–50 GB | Reels 2D, gráficos, narración, FFmpeg y subtítulos ligeros. |
+| Producción híbrida y 3D moderado | 4–6 núcleos o más / 32 GB | 4 GB VRAM (como GTX 1650) | 60–100 GB | 2D/EEVEE moderado, Earshot CPU, modelos locales pequeños opcionales y montaje selectivo. |
+| Generación local con más margen | 6 núcleos o más / 32 GB | 8 GB VRAM o más | 100 GB o más, según pesos y caché | Probar resoluciones/duraciones superiores de forma escalonada sin garantizar rendimiento. |
+
+Estos rangos son recomendaciones de planificación, no requisitos oficiales ni garantías. El modelo elegido y los recursos libres condicionan el resultado. Una GPU con más VRAM no resuelve por sí sola anatomía, continuidad o calidad narrativa. Para la ruta híbrida, el servicio externo puede tener límites y costes; solo se usa con autorización previa.
+
 ## Pruebas históricas de referencia (no promesas)
 - GTX 1650 4 GB: prueba 2D/HyperFrames estricta 5 s, 720x1280, 30 fps y AAC; 150 cuadros, sin alertas del render, ~11 s de procesamiento en esa prueba.
 - LTX 2B/FP8 + T5 FP8, ComfyUI portable: muestra de 5 s, 288x512 nativo/16 fps tardó unos 143 s (pico total VRAM de 2.927 MiB); otra prueba 384x672 tardó ~257 s y pico 3.520 MiB. Las características internas de la toma no son idénticas.

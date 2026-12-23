@@ -2,6 +2,10 @@
 
 Entorno Windows de referencia, Python 3.12.10 y FFmpeg 9.1. No se efectuó una instalación limpia de todos los programas desde cero; los ejecutables existentes se reutilizaron para las comprobaciones. No se generaron créditos ni se publicó contenido.
 
+## Equipo de referencia verificado
+
+Inventario de la máquina de pruebas confirmado el 23-12-2026: Intel Core i5-10300H (4 núcleos/8 hilos), 32 GB RAM (31,8 GiB utilizables), GTX 1650 4 GiB VRAM (driver 621.01), dos SSD de 512 y 500 GB nominales, Windows 11 Home x64 (10.0.26300). Se verificaron el hardware y la disponibilidad del sistema; ampliar RAM o cambiar GPU no se ha ensayado en esta edición. Los perfiles recomendados son estimaciones razonadas, no benchmarks adicionales.
+
 | Comprobación | Resultado |
 |---|---|
 | Validador de estructura propio | OK: YAML frontmatter, nombre, rutas relativas, enlaces internos, catálogo JSON, coherencia manifiesto/lock y hosts de paquetes |

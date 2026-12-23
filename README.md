@@ -2,6 +2,22 @@
 
 Una metodología para producir contenido audiovisual original en equipos modestos, sin obligación de añadir otra suscripción. La IA dirige y automatiza un conjunto de herramientas locales; **la skill no es un modelo de video ni una aplicación que funcione sola**.
 
+## Equipo de referencia verificado
+
+Pruebas realizadas en Windows en diciembre de 2026; inventario de hardware confirmado el 23-12-2026, no requisitos mínimos certificados.
+
+| Componente | Equipo probado |
+|---|---|
+| CPU | Intel Core i5-10300H, 4 núcleos / 8 hilos, 2,50 GHz base |
+| RAM | 32 GB instalados (31,8 GiB utilizables) |
+| GPU | NVIDIA GeForce GTX 1650, 4 GB de VRAM (4096 MiB), controlador 621.01 |
+| Almacenamiento | Dos SSD de 512 GB y 500 GB nominales |
+| Sistema | Windows 11 Home, 64 bits |
+
+**Recomendación de entrada:** CPU de 4 núcleos, 16 GB de RAM y SSD con 30 GB libres para 2D, edición y audio básico; no exige GPU dedicada. Con 8–12 GB de RAM, probar primero una escena sencilla, no prometer rendimiento. Para 2D/3D e IA local selectiva, recomendamos 32 GB de RAM, GPU de 4 GB o más y 60–100 GB libres según los modelos. Para mayor margen generativo, 8 GB de VRAM o más es orientativo, no obligatorio ni garantía. No es necesario comprar hardware para probar la ruta básica.
+
+Las pruebas 2D, Blender, audio CPU y la muestra generativa modesta se realizaron en el equipo de referencia. Los perfiles inferiores y superiores son recomendaciones, no equipos validados. Consulta el [detalle y límites](estudio-video-bajo-costo/references/decisiones.md).
+
 ## Qué incluye
 - [Skill principal](estudio-video-bajo-costo/SKILL.md): instrucciones para el agente y selección de técnicas por toma.
 - [Manual de instalación desde cero](estudio-video-bajo-costo/references/instalacion.md): Windows, estructura, comandos, herramientas adicionales y pruebas.
@@ -26,7 +42,7 @@ El estudio original utilizó HTML/SVG/GSAP/HyperFrames para explicativos, Blende
 La rama híbrida es optativa: primero storyboard, identidad y animatic; solo si el usuario dispone de una herramienta externa y la autoriza, gastar créditos selectivamente; montar y verificar localmente. No se promete viralidad, render nativo 4K, licencias de material ajeno ni publicación automática.
 
 ## Estado para GitHub
-Edición inicial v0.1.0: documentación original, dependencias y utilidades de diagnóstico listas para revisar. La prueba de humo no valida todos los escenarios ni constituye certificación de todos los módulos. Las dependencias se descargan desde sus fuentes: no se redistribuyen otras skills, modelos, assets privados, cuentas, historiales ni credenciales.
+Edición de revisión v0.1.1 (ficha de hardware añadida; pruebas de base v0.1.0): documentación original, dependencias y utilidades de diagnóstico listas para revisar. La prueba de humo no valida todos los escenarios ni constituye certificación de todos los módulos. Las dependencias se descargan desde sus fuentes: no se redistribuyen otras skills, modelos, assets privados, cuentas, historiales ni credenciales.
  
 **Licencia propuesta**: MIT únicamente para la documentación/código original de este repositorio, pendiente de aprobación del titular antes de publicar. Lee [LICENCIA-PROPUESTA.md](LICENCIA-PROPUESTA.md) y [referencias de terceros](estudio-video-bajo-costo/references/catalogo.md). Los programas y recursos externos conservan sus propios términos. Esta edición se encuentra en un repositorio privado de revisión; aún no se ha publicado ni licenciado para distribución pública.
 
