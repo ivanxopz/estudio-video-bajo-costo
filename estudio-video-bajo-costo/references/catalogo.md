@@ -39,3 +39,7 @@ Las 27 globales y 14 de proyecto se registraron como nombres únicos en el inven
 - Blender MCP, yt-dlp y Earshot (generación, medición, cacheo, MCP y reconocimiento offline de una muestra) fueron comprobados individualmente el 23-12-2026. No se ha probado el conjunto de forma integral. Instalar solo tras revisión y verificar cada herramienta; ver [instalacion.md](instalacion.md).
 
 Licencias: cada programa, skill, modelo, música, fuente y captura retiene sus derechos y términos. Este proyecto enlaza orígenes; no pretende licenciar su software, logos o contenido.
+
+
+## Ampliación opcional v0.1.3 (24-12-2026)
+Consulta [85 skills externas, fuentes fijadas y aliases](skills-externas.md) y [manifiesto](skills-externas.json). El inventario nuevo no reemplaza el histórico ni constituye requisito para instalar el estudio. No se redistribuye código ajeno.

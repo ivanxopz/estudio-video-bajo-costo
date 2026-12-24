@@ -110,3 +110,7 @@ python estudio-video-bajo-costo/scripts/validar_skill.py
 - Arte rígido: añade poses útiles y articulaciones, no confundir interpolar con animar.
 - No hay audio: inspecciona streams primero; si hay audio, comprueba niveles y reproducción.
 - Instalación interrumpida: verifica destino y log antes de repetir. Documenta estado exacto, desde qué versión y qué queda bloqueado.
+
+
+## Módulos opcionales de contenido, marketing y motion
+Para añadir las skills verificadas en v0.1.3, consulta [skills-externas.md](skills-externas.md). Instala solo las necesarias, sin sustituir las instaladas y sin ejecutar scripts de terceros durante la copia. Los motores, APIs y paquetes de componentes tienen requisitos y licencias independientes.

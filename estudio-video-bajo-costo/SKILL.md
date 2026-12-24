@@ -28,3 +28,8 @@ Lee [produccion.md](references/produccion.md) cuando dirijas video narrativo, de
 - Confirma pista de audio, claridad de voz, continuidad, picos y sincronía; no confundas música muy baja con ausencia de audio. Para reels, exporta habitualmente vertical 9:16 (720x1280 o 1080x1920 si el detalle de origen lo justifica), H.264/AAC y tasa de fotogramas coherente.
 - Registra archivo, duración, resolución nativa y de entrega, FPS, codec, recursos, coste, limitaciones y comparaciones. Entrega MP4 principal fácil de encontrar más fuentes y registro cuando se pidan. No publiques sin aprobación.
 - Lee [qa.md](references/qa.md) para pruebas, umbrales, métricas y decisión aprobar/corregir. Usa los scripts de diagnóstico solo en el directorio autorizado. Nunca sustituyas validación audiovisual por un log técnico.
+
+## 4. Skills externas opcionales y aprendizaje
+- Consulta [skills-externas.md](references/skills-externas.md) y el manifiesto de revisiones. Usa Instagram Agent y Marketing Skills para investigación y guion; Remotion y Remocn para movimiento, plantillas y subtítulos si aportan al proyecto. No conviertas las 85 skills en requisito de un PC modesto.
+- Antes de ejecutar scripts, instalar componentes, conectar cuentas, enviar mensajes, publicar o gastar créditos, comprueba necesidad, licencia, seguridad y autorización específica. La instalación de una skill no concede permisos ni valida sus métricas.
+- Compara el piloto con el método previo, registra evidencia y conserva las técnicas que mejoren la entrega; no copies guiones, música ni secuencias ajenas.
