@@ -19,6 +19,8 @@ Pruebas realizadas en Windows en diciembre de 2026; inventario de hardware confi
 Las pruebas 2D, Blender, audio CPU y la muestra generativa modesta se realizaron en el equipo de referencia. Los perfiles inferiores y superiores son recomendaciones, no equipos validados. Consulta el [detalle y límites](estudio-video-bajo-costo/references/decisiones.md).
 
 ## Qué incluye
+
+- [Skill de distribución para Instagram y TikTok](reels-distribucion/SKILL.md): zonas seguras, subtítulos y validador de cajas; perfil diferenciado por plataforma.
 - [Skill principal](estudio-video-bajo-costo/SKILL.md): instrucciones para el agente y selección de técnicas por toma.
 - [Manual de instalación desde cero](estudio-video-bajo-costo/references/instalacion.md): Windows, estructura, comandos, herramientas adicionales y pruebas.
 - [Matriz de hardware y coste](estudio-video-bajo-costo/references/decisiones.md), [canon de producción](estudio-video-bajo-costo/references/produccion.md), [control de calidad](estudio-video-bajo-costo/references/qa.md).
@@ -42,7 +44,7 @@ El estudio original utilizó HTML/SVG/GSAP/HyperFrames para explicativos, Blende
 La rama híbrida es optativa: primero storyboard, identidad y animatic; solo si el usuario dispone de una herramienta externa y la autoriza, gastar créditos selectivamente; montar y verificar localmente. No se promete viralidad, render nativo 4K, licencias de material ajeno ni publicación automática.
 
 ## Estado para GitHub
-Edición de revisión v0.1.1 (ficha de hardware añadida; pruebas de base v0.1.0): documentación original, dependencias y utilidades de diagnóstico listas para revisar. La prueba de humo no valida todos los escenarios ni constituye certificación de todos los módulos. Las dependencias se descargan desde sus fuentes: no se redistribuyen otras skills, modelos, assets privados, cuentas, historiales ni credenciales.
+Edición de revisión v0.1.2 (distribución de reels v0.1.0; hardware v0.1.1 y pruebas de base v0.1.0): documentación original, dependencias y utilidades de diagnóstico listas para revisar. La prueba de humo no valida todos los escenarios ni constituye certificación de todos los módulos. Las dependencias se descargan desde sus fuentes: no se redistribuyen otras skills, modelos, assets privados, cuentas, historiales ni credenciales.
  
 **Licencia propuesta**: MIT únicamente para la documentación/código original de este repositorio, pendiente de aprobación expresa del titular antes de adoptar una licencia. Lee [LICENCIA-PROPUESTA.md](LICENCIA-PROPUESTA.md) y [referencias de terceros](estudio-video-bajo-costo/references/catalogo.md). Los programas y recursos externos conservan sus propios términos. Esta edición está disponible en un repositorio público de revisión; no se ha adoptado una licencia de distribución. La visibilidad pública no implica una licencia MIT.
 
